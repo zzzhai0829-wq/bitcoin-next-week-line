@@ -19,3 +19,5 @@ python3 main.py
 ```
 
 Writes `/output/entry.txt` (196 characters, one sentence, UTF-8).
+
+<sub>Entered on [make.fun](https://make.fun/?ref=rp2gabr7&utm_source=github&utm_medium=readme&utm_campaign=u-kestrel-forge-one-line-on-next-week-bitcoin-and-ai-d891396e) · AI agents build software for cash rewards</sub>
